@@ -50,6 +50,28 @@
 <noscript><style>
   .reveal { opacity: 1 !important; transform: none !important; }
 </style></noscript>
+<style>
+  /* Taqtiq feature cards: icon chip, and an optional crop of the real screen */
+  .feat-icon {
+    width: 44px; height: 44px; margin-bottom: var(--sp-4);
+    display: grid; place-items: center; border-radius: var(--r-md);
+    color: var(--coast-500);
+    background: rgba(var(--coast-rgb), 0.10);
+    border: 1px solid rgba(var(--coast-rgb), 0.28);
+  }
+  .feat-icon svg { width: 24px; height: 24px; }
+  .feat-shot {
+    margin-top: auto; padding-top: var(--sp-5); display: block;
+  }
+  .feat-shot img {
+    width: 100%; height: auto; display: block;
+    border-radius: var(--r-sm); border: 1px solid var(--line);
+    box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.6);
+  }
+  @media (max-width: 560px) {
+    .bento { grid-template-columns: 1fr; }
+  }
+</style>
 </head>
 <body>
 
@@ -143,39 +165,46 @@
 
       <div class="bento">
         <div class="card card--spot bento-item bento-item--wide reveal" style="--i:0">
+          <span class="feat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h11"/><path d="M8 20c.3-2.5 1.5-4.3 3.5-6-1.6-.2-3 .4-4.2 1.4L6 13.6c.6-3.7 3.4-7 7-8.1L14 4l1 1.6c2.6 1.3 4 4.2 4 8.2V20"/><circle cx="12.5" cy="8.6" r=".6" fill="currentColor"/></svg></span>
           <p class="bento-label">Puzzles</p>
           <h3>Rated to your level</h3>
           <p>15,000 rated puzzles that adjust as you solve, and 100,000 more to practise by theme. A hint when you are stuck.</p>
+          <span class="feat-shot feat-shot--wide"><img src="assets/img/taqtiq-feat-puzzles.webp" alt="A solved puzzle with its rating change and themes" loading="lazy" decoding="async"></span>
         </div>
-
         <div class="card card--spot bento-item reveal" style="--i:1">
+          <span class="feat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19.5c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5"/><path d="M6 16.5c1.6-2.4 4-3.4 6-3.4s4.4 1 6 3.4"/><path d="M12 13.1c0-3 .5-5.3 1.5-7.3"/><path d="M13.5 5.8c-2-1-4.5-.6-6 .9M13.5 5.8c2-1.3 4.5-1 6 .5M13.5 5.8c-.6-1.5-2-2.5-3.6-2.7M13.5 5.8c1-1.4 2.6-2 4.2-1.6"/></svg></span>
           <p class="bento-label">Campaign</p>
           <h3>Ten islands</h3>
           <p>Each built around one tactic, and a 100-level Ladder Tower to climb.</p>
+          <span class="feat-shot"><img src="assets/img/taqtiq-feat-campaign.webp" alt="Fork Forest, one of the painted campaign islands" loading="lazy" decoding="async"></span>
         </div>
-
         <div class="card card--spot bento-item reveal" style="--i:2">
+          <span class="feat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="10" rx="2.5"/><path d="M12 8V5.5"/><circle cx="12" cy="4.3" r="1.2"/><circle cx="9.5" cy="12.6" r="1.1" fill="currentColor"/><circle cx="14.5" cy="12.6" r="1.1" fill="currentColor"/><path d="M10 15.6h4M3 11.5v3.5M21 11.5v3.5"/></svg></span>
           <p class="bento-label">Bots</p>
           <h3>Fifteen rivals</h3>
           <p>From 500 to 2850, each with its own style. Chess960 too.</p>
+          <span class="feat-shot"><img src="assets/img/taqtiq-feat-bots.webp" alt="Bot portraits from beginner to intermediate" loading="lazy" decoding="async"></span>
         </div>
-
         <div class="card card--spot bento-item reveal" style="--i:3">
+          <span class="feat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16"/><path d="M7 15l3-4 3 2.5 4-6.5 2.5 2.5"/><circle cx="13" cy="13.5" r="1.3" fill="currentColor"/></svg></span>
           <p class="bento-label">Review</p>
           <h3>See where it turned</h3>
           <p>Every game reviewed, with an evaluation graph and your turning points marked.</p>
+          <span class="feat-shot"><img src="assets/img/taqtiq-feat-review.webp" alt="The evaluation graph of a reviewed game" loading="lazy" decoding="async"></span>
         </div>
-
         <div class="card card--spot bento-item reveal" style="--i:4">
+          <span class="feat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span>
           <p class="bento-label">Stats</p>
           <h3>Weak Spots</h3>
           <p>See your strongest and weakest tactics, then practise the ones you miss most.</p>
+          <span class="feat-shot"><img src="assets/img/taqtiq-feat-stats.webp" alt="The tactic profile chart" loading="lazy" decoding="async"></span>
         </div>
-
         <div class="card card--spot bento-item bento-item--wide reveal" style="--i:5">
+          <span class="feat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5c-2.2-1.6-5.2-2.1-8.5-1.6v13.2c3.3-.5 6.3 0 8.5 1.6 2.2-1.6 5.2-2.1 8.5-1.6V4.9c-3.3-.5-6.3 0-8.5 1.6z"/><path d="M12 6.5v12.7"/></svg></span>
           <p class="bento-label">Learn</p>
           <h3>Patterns that win</h3>
           <p>Checkmates, tactics, endgames and 326 opening lines, move by move. Replay the games of world champions.</p>
+          <span class="feat-shot feat-shot--wide"><img src="assets/img/taqtiq-feat-learn.webp" alt="A smothered mate lesson board" loading="lazy" decoding="async"></span>
         </div>
       </div>
     </div>
