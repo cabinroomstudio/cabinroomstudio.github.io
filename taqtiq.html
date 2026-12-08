@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taqtiq - chess puzzles that teach, for Android | Cabin Room Studio</title>
+<meta name="description" content="Taqtiq is an Android chess puzzle app. Rated puzzles from real games, a 100-level campaign across ten islands, fifteen bots with game review, and lessons on checkmates, tactics, endgames and openings. In early access on Google Play.">
+<link rel="canonical" href="https://cabinroomstudio.github.io/taqtiq.html">
+<meta name="theme-color" content="#10161D">
+
+<meta property="og:title" content="Taqtiq - chess puzzles that teach">
+<meta property="og:description" content="Find the move that wins. Rated puzzles from real games, a 100-level campaign, fifteen bots and lessons that explain the patterns.">
+<meta property="og:image" content="https://cabinroomstudio.github.io/og-taqtiq.jpg">
+<meta property="og:url" content="https://cabinroomstudio.github.io/taqtiq.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cabin Room Studio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Taqtiq - chess puzzles that teach">
+<meta name="twitter:description" content="Find the move that wins. Rated puzzles from real games, a 100-level campaign, fifteen bots and lessons that explain the patterns.">
+<meta name="twitter:image" content="https://cabinroomstudio.github.io/og-taqtiq.jpg">
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/sections.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Taqtiq",
+      "operatingSystem": "Android",
+      "applicationCategory": "GameApplication",
+      "url": "https://play.google.com/store/apps/details?id=com.cabinroomstudio.chesspuzzle",
+      "description": "Chess puzzles that teach. Rated puzzles from real games, a 100-level campaign across ten islands, fifteen bots with game review, and lessons on checkmates, tactics, endgames and openings.",
+      "publisher": { "@type": "Organization", "name": "Cabin Room Studio", "url": "https://cabinroomstudio.github.io/" }
+    }
+  ]
+}
+</script>
+<noscript><style>
+  .reveal { opacity: 1 !important; transform: none !important; }
+</style></noscript>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="dot-field" aria-hidden="true"></div>
+<div class="aurora" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="nav-logo" href="index.html">
+    <svg class="nav-mark" viewBox="0 0 64 64" aria-hidden="true">
+      <path d="M32 6 L54 24 L48 24 L48 54 L16 54 L16 24 L10 24 Z" fill="none" stroke="#e0a94a" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M32 6 L32 24 L48 24" fill="none" stroke="#e0a94a" stroke-width="2.6" stroke-linejoin="round" opacity="0.55"/>
+    </svg>
+    Cabin Room Studio
+  </a>
+
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#features">Features</a>
+    <a href="#screenshots">Screenshots</a>
+    <a href="#pro">Pro</a>
+    <a href="index.html">Studio</a>
+  </nav>
+
+  <a class="btn btn--ghost nav-cta" href="index.html#contact">Get in touch</a>
+
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+    <span></span>
+  </button>
+</header>
+
+<nav class="drawer" id="drawer" aria-label="Mobile">
+  <a href="#features" style="--i:0">Features</a>
+  <a href="#screenshots" style="--i:1">Screenshots</a>
+  <a href="#pro" style="--i:2">Pro</a>
+  <a href="index.html" style="--i:3">Studio</a>
+  <a href="index.html#contact" style="--i:4">Get in touch</a>
+</nav>
+
+<!-- the app's own accent, the puzzle knight's gold -->
+<main id="main" style="--coast-500:#E8BE68; --coast-400:#F1D396; --coast-rgb:232,190,104">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero hero--banner">
+    <div class="u-container">
+      <div class="hero-banner shotcard">
+        <img src="assets/img/taqtiq-banner.jpg" width="1024" height="500" alt="Taqtiq app artwork: chess puzzles that teach" fetchpriority="high" decoding="async">
+      </div>
+
+      <div class="hero-copy">
+        <a class="app-crumb" href="index.html">Cabin Room Studio</a>
+
+        <div class="app-title">
+          <h1>Taqtiq</h1>
+        </div>
+
+        <p class="hero-sub">Chess puzzles that teach. Every puzzle comes from a real game and is rated to your level, so you are always solving at the edge of what you can see. Find the move that wins, one tactic at a time.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn--play" href="https://play.google.com/store/apps/details?id=com.cabinroomstudio.chesspuzzle" target="_blank" rel="noopener">
+            <span class="play-mark" aria-hidden="true">
+              <svg viewBox="0 0 512 512">
+                <path d="M42.5 19.5C34 28.5 29 42 29 59.5v393c0 17.5 5 31 13.5 40l2 2L273 261.5v-5L44.5 17.5l-2 2z" fill="#00d4ff"/>
+                <path d="M348 336.5l-75-75v-5l75-75 1.7 1 88.8 50.5c25.4 14.4 25.4 38 0 52.5L349.7 335.5l-1.7 1z" fill="#ffd900"/>
+                <path d="M349.7 335.5L273 259 42.5 489.5c8.5 9 22.5 10 38 1.5l269.2-155.5" fill="#ff3a44"/>
+                <path d="M349.7 176.5L80.5 21c-15.5-8.5-29.5-7.5-38 1.5L273 259l76.7-82.5z" fill="#00e676"/>
+              </svg>
+            </span>
+            <span class="play-copy"><small>Early access on</small>Google Play</span>
+          </a>
+          <a class="btn btn--ghost" href="#features">See what it does</a>
+        </div>
+
+        <p class="hero-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          In early access: the Play link opens once you have joined the test. <a href="index.html#contact" style="color:var(--amber-500)">Ask to join</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURES ================= -->
+  <section class="section" id="features">
+    <div class="u-container">
+      <div class="section-head reveal">
+        <p class="u-eyebrow">What it does</p>
+        <h2>Learn tactics, not just guess them.</h2>
+        <p>Puzzles first, and everything around them there to help you see more.</p>
+      </div>
+
+      <div class="bento">
+        <div class="card card--spot bento-item bento-item--wide reveal" style="--i:0">
+          <p class="bento-label">Puzzles</p>
+          <h3>Rated to your level</h3>
+          <p>15,000 rated puzzles that adjust as you solve, and 100,000 more to practise by theme. A hint when you are stuck.</p>
+          <div class="bento-mock--box"><span>Rating</span><b>+22</b></div>
+        </div>
+
+        <div class="card card--spot bento-item reveal" style="--i:1">
+          <p class="bento-label">Campaign</p>
+          <h3>Ten islands</h3>
+          <p>Each built around one tactic, and a 100-level Ladder Tower to climb.</p>
+          <div class="bento-mock--box"><span>Level</span><b>24</b></div>
+        </div>
+
+        <div class="card card--spot bento-item reveal" style="--i:2">
+          <p class="bento-label">Bots</p>
+          <h3>Fifteen rivals</h3>
+          <p>From 500 to 2850, each with its own style. Chess960 too.</p>
+          <div class="bento-mock--box"><span>Ines</span><b>1800</b></div>
+        </div>
+
+        <div class="card card--spot bento-item reveal" style="--i:3">
+          <p class="bento-label">Review</p>
+          <h3>See where it turned</h3>
+          <p>Every game reviewed, with your turning points marked.</p>
+          <div class="bento-mock">
+            <svg width="100%" height="40" viewBox="0 0 160 32" aria-hidden="true"><path d="M2,20 C14,18 18,24 28,22 C40,20 44,12 52,14 C64,17 68,26 78,24 C90,22 94,10 102,12 C114,14 118,6 128,8 C140,10 148,4 158,5" fill="none" stroke="#E8BE68" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+
+        <div class="card card--spot bento-item reveal" style="--i:4">
+          <p class="bento-label">Stats</p>
+          <h3>Weak Spots</h3>
+          <p>Practise the tactics you miss most.</p>
+          <div class="bento-mock">
+            <span class="dot-row"><i class="on"></i><i class="on"></i><i></i><i class="on"></i></span>
+          </div>
+        </div>
+
+        <div class="card card--spot bento-item bento-item--wide reveal" style="--i:5">
+          <p class="bento-label">Learn</p>
+          <h3>Patterns that win</h3>
+          <p>Checkmates, tactics, endgames and 326 opening lines, move by move. Replay the games of world champions.</p>
+          <div class="bento-mock--box"><span>Lines</span><b>326</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SCREENSHOTS ================= -->
+  <section class="section section--seam" id="screenshots">
+    <div class="u-container">
+      <div class="section-head reveal">
+        <p class="u-eyebrow">A look inside</p>
+        <h2>Screenshots</h2>
+        <p>Tap any screen to see it larger.</p>
+      </div>
+
+      <div class="shots reveal">
+        <button class="shot" type="button" aria-label="View the Home screen larger">
+          <span class="shotcard"><img src="assets/img/taqtiq-01-home.webp" width="640" height="1138" alt="The Taqtiq Home screen with rating, streak and the daily puzzle" loading="lazy" decoding="async"></span>
+        </button>
+        <button class="shot" type="button" aria-label="View a solved puzzle larger">
+          <span class="shotcard"><img src="assets/img/taqtiq-02-puzzles.webp" width="640" height="1138" alt="A solved Taqtiq puzzle with its rating change and themes" loading="lazy" decoding="async"></span>
+        </button>
+        <button class="shot" type="button" aria-label="View the campaign larger">
+          <span class="shotcard"><img src="assets/img/taqtiq-03-campaign.webp" width="640" height="1138" alt="Fork Forest, one of the ten painted campaign islands" loading="lazy" decoding="async"></span>
+        </button>
+        <button class="shot" type="button" aria-label="View the bots larger">
+          <span class="shotcard"><img src="assets/img/taqtiq-04-bots.webp" width="640" height="1138" alt="The Taqtiq bots, fifteen rivals from 500 to 2850" loading="lazy" decoding="async"></span>
+        </button>
+        <button class="shot" type="button" aria-label="View game review larger">
+          <span class="shotcard"><img src="assets/img/taqtiq-05-review.webp" width="640" height="1138" alt="Taqtiq game review with the evaluation graph and key moments" loading="lazy" decoding="async"></span>
+        </button>
+        <button class="shot" type="button" aria-label="View a lesson larger">
+          <span class="shotcard"><img src="assets/img/taqtiq-06-learn.webp" width="640" height="1138" alt="A Taqtiq checkmate pattern lesson, the smothered mate" loading="lazy" decoding="async"></span>
+        </button>
+        <button class="shot" type="button" aria-label="View stats larger">
+          <span class="shotcard"><img src="assets/img/taqtiq-07-stats.webp" width="640" height="1138" alt="Taqtiq stats with the tactic profile and theme accuracy" loading="lazy" decoding="async"></span>
+        </button>
+        <button class="shot" type="button" aria-label="View a champions game larger">
+          <span class="shotcard"><img src="assets/img/taqtiq-08-champions.webp" width="640" height="1138" alt="Karpov against Kasparov, Moscow 1985, replayed in Taqtiq" loading="lazy" decoding="async"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRO ================= -->
+  <section class="section" id="pro">
+    <div class="u-container">
+      <div class="card card--spot pro-card reveal">
+        <p class="u-eyebrow">Optional</p>
+        <h2>Taqtiq Pro</h2>
+        <p>The app shows ads. One purchase unlocks Pro, removes the ads and adds the extras that help you learn from your mistakes.</p>
+        <ul class="pro-list">
+          <li>No ads</li>
+          <li>An explanation for every puzzle (one a day without Pro)</li>
+          <li>The better move at each turning point of your games</li>
+          <li>Retry the moments you got wrong</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRIVACY ================= -->
+  <section class="section section--seam" id="privacy">
+    <div class="u-container">
+      <div class="card card--spot privacy-card reveal">
+        <svg class="privacy-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <rect x="5" y="11" width="14" height="9" rx="1.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+        </svg>
+        <div>
+          <h2>Your progress stays on your phone</h2>
+          <p>We run no server for Taqtiq. Your ratings, streaks, campaign progress and settings live on your device, and you can back them up to a file whenever you want. The app shows ads and reports crashes through Google services, and the privacy policy sets out exactly what they collect.</p>
+          <a class="btn btn--ghost" href="chesspuzzle-privacy.html">Read the privacy policy</a>
+          <p class="note-line">Puzzles come from the Lichess open puzzle database. The bots are Stockfish, running on your phone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section">
+    <div class="u-container">
+      <div class="card app-cta reveal">
+        <h2>Find the move that wins</h2>
+        <p>Taqtiq is in early access on Google Play. Want to try it before everyone else? Tell us and we will add you to the test.</p>
+        <div class="hero-actions">
+          <a class="btn btn--play" href="https://play.google.com/store/apps/details?id=com.cabinroomstudio.chesspuzzle" target="_blank" rel="noopener">
+            <span class="play-mark" aria-hidden="true">
+              <svg viewBox="0 0 512 512">
+                <path d="M42.5 19.5C34 28.5 29 42 29 59.5v393c0 17.5 5 31 13.5 40l2 2L273 261.5v-5L44.5 17.5l-2 2z" fill="#00d4ff"/>
+                <path d="M348 336.5l-75-75v-5l75-75 1.7 1 88.8 50.5c25.4 14.4 25.4 38 0 52.5L349.7 335.5l-1.7 1z" fill="#ffd900"/>
+                <path d="M349.7 335.5L273 259 42.5 489.5c8.5 9 22.5 10 38 1.5l269.2-155.5" fill="#ff3a44"/>
+                <path d="M349.7 176.5L80.5 21c-15.5-8.5-29.5-7.5-38 1.5L273 259l76.7-82.5z" fill="#00e676"/>
+              </svg>
+            </span>
+            <span class="play-copy"><small>Early access on</small>Google Play</span>
+          </a>
+          <a class="btn btn--ghost" href="index.html#contact">Ask to join the test</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="u-container">
+    <div class="footer-grid">
+      <div class="footer-brand-col">
+        <div class="footer-brand">
+          <svg class="footer-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M32 6 L54 24 L48 24 L48 54 L16 54 L16 24 L10 24 Z" fill="none" stroke="#e0a94a" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M32 6 L32 24 L48 24" fill="none" stroke="#e0a94a" stroke-width="2" stroke-linejoin="round" opacity="0.55"/>
+          </svg>
+          Cabin Room Studio
+        </div>
+        <p class="footer-blurb">An independent Android studio building focused apps that respect your time and your data.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Taqtiq</h4>
+        <ul>
+          <li><a href="chesspuzzle-privacy.html">Privacy policy</a></li>
+          <li><a href="chesspuzzle-terms.html">Terms of use</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-base">
+      <p class="footer-copy">
+        &copy; <span class="js-year">2026</span> Cabin Room Studio. Built on coffee
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h15a2 2 0 0 1 0 4h-1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M3 9v7a4 4 0 0 0 4 4h7a4 4 0 0 0 4-4V9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        and patience
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12M6 21h12M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </p>
+      <a class="footer-copy" href="#main">Back to top &uarr;</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= LIGHTBOX ================= -->
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" aria-hidden="true">
+  <button class="lightbox-btn lightbox-close" type="button" aria-label="Close">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <button class="lightbox-btn lightbox-btn--prev" type="button" aria-label="Previous screenshot">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <img class="lightbox-img" alt="">
+  <button class="lightbox-btn lightbox-btn--next" type="button" aria-label="Next screenshot">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+  <p class="lightbox-count"></p>
+</div>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
