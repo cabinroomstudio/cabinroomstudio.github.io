@@ -52,16 +52,17 @@
     <div class="legal-head">
       <p class="u-eyebrow">Taqtiq</p>
       <h1>Privacy Policy</h1>
-      <p class="legal-meta"><span>Taqtiq</span><span>Last updated 24 November 2026</span></p>
+      <p class="legal-meta"><span>Taqtiq</span><span>Last updated 9 December 2026</span></p>
     </div>
 
     <div class="legal-body">
       <p>This policy explains what Taqtiq collects, how it's used, and what stays entirely on your device. Taqtiq is developed by Cabin Room Studio.</p>
       <h2>The short version</h2>
-      <p>Taqtiq has no accounts and never asks for your name, email, or phone number. Your puzzle progress lives on your device. The app does show ads and does report crashes, and those services collect device-level identifiers - the sections below say exactly what and why.</p>
+      <p>Taqtiq has no accounts of its own. If you add a name or photo, it stays on your phone and is never sent to us; only if you sign in to Google Play Games does a copy of your progress, with your name, go to your own Google account. The app never asks for your email or phone number. Your puzzle progress lives on your device. The app does show ads and does report crashes, and those services collect device-level identifiers - the sections below say exactly what and why.</p>
       <h2>What stays on your device</h2>
       <p>Your puzzle attempts, ratings, stats, streaks, achievements, campaign progress, Bot arena results, spaced-repetition schedule, and all your settings (piece style, board colours, theme, sound) are stored locally on your device. This is not uploaded to us - we operate no server and have no account system, so there is nowhere for it to go.</p>
-      <p>Android's own Auto Backup may copy your progress and settings to your Google Drive if you have device backup switched on. That backup is controlled by you in Android's settings, is tied to your Google account, and is not readable by us. You can also export a copy yourself from <strong>More &rsaquo; Backup &amp; Restore</strong>, which writes a JSON file to your Downloads folder or to a place you pick, and only you control it.</p>
+      <p>If you give yourself a name or pick a photo for your profile, they are kept the same way: the photo is a small copy in the app's own storage on your phone, and neither is uploaded.</p>
+      <p>Android's own Auto Backup may copy your progress and settings to your Google Drive if you have device backup switched on. That backup is controlled by you in Android's settings, is tied to your Google account, and is not readable by us. You can also export a copy yourself from <strong>Settings &rsaquo; Backup &amp; restore</strong>, which writes a JSON file to your Downloads folder or to a place you pick, and only you control it.</p>
       <h2>Advertising</h2>
       <p>The app shows ads through Google AdMob. To serve and measure ads, the Google Mobile Ads SDK collects device and app information including your device's advertising ID, IP address, and ad interactions such as impressions and clicks. This is used for ad delivery, frequency capping, and fraud prevention, and may be used for personalised advertising depending on your own settings.</p>
       <p>You can reset or delete your advertising ID at any time in <strong>Android Settings &rsaquo; Privacy &rsaquo; Ads</strong>, which also lets you opt out of ad personalisation. Google's handling of this data is covered by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and the <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a> page.</p>
@@ -71,6 +72,8 @@
       <p>The app uses Firebase Crashlytics so that crashes get fixed. When the app crashes it sends a stack trace along with device state - model, Android version, available memory, and a randomly generated installation identifier. That identifier is not linked to you personally and we cannot use it to contact you.</p>
       <p>Firebase Remote Config is used to change settings such as the ad frequency without shipping an app update. It fetches configuration values and sends an app instance identifier to do so.</p>
       <p>Both are Google services, covered by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+      <h2>Google Play Games</h2>
+      <p>If Google Play Games is on your phone, the app signs you in to it when it opens, as many games do. Signing in is your choice: you can decline, and the app works the same without it. While you are signed in, the app reads your Play Games player id and display name to show who is signed in, sends the achievements you earn to Play Games, and keeps a copy of your progress as a saved game in your Google account, so it can come back on a new phone. That copy holds what a backup file holds, including the name you set in the app and which profile picture you picked; a photo itself stays on your phone. It is written when you leave the app, at most every few minutes, or when you tap Save to Play Games now in <strong>Settings &rsaquo; Backup &amp; restore</strong>. We cannot read it: it is kept by Google under Google's Privacy policy at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>, and you can delete it from the Play Games settings.</p>
       <h2>Purchases</h2>
       <p>Pro (and the older Remove Ads) is sold through Google Play Billing as a one-time purchase. The purchase itself is handled entirely by Google Play - the app never sees your payment details. It only receives whether the entitlement is active, and stores that answer on your device.</p>
       <h2>Network requests the app makes</h2>
@@ -78,7 +81,7 @@
         <li>Sending a friend invite creates a game challenge on <a href="https://lichess.org" target="_blank" rel="noopener">lichess.org</a>.</li>
         <li>The Analysis screen can fetch a cached engine evaluation from <a href="https://lichess.org" target="_blank" rel="noopener">lichess.org</a> for the position you are viewing.</li>
         <li>In Analysis, positions with seven pieces or fewer can be looked up in the endgame tablebase at <a href="https://tablebase.lichess.ovh" target="_blank" rel="noopener">tablebase.lichess.ovh</a>.</li>
-        <li>The Live tab fetches tournament broadcasts, games, player profiles and rankings from <a href="https://lichess.org" target="_blank" rel="noopener">lichess.org</a> and the public chess.com API (<a href="https://api.chess.com" target="_blank" rel="noopener">api.chess.com</a>), and chess news from the Lichess blog feed on <a href="https://lichess.org" target="_blank" rel="noopener">lichess.org</a>. Live shows no pictures from other sites. The links to FIDE, chess.com and ChessBase news open those sites in your browser; the app itself sends them nothing.</li>
+        <li>The Live tab fetches tournament broadcasts, games, player profiles and rankings from <a href="https://lichess.org" target="_blank" rel="noopener">lichess.org</a> and the public chess.com API (<a href="https://api.chess.com" target="_blank" rel="noopener">api.chess.com</a>), and chess news from the Lichess blog feed on lichess.org. Live shows no pictures from other sites. The links to FIDE, chess.com and ChessBase news open those sites in your browser; the app itself sends them nothing.</li>
       </ul>
       <p>These send only board positions, moves and the tournaments, games or players you look up, never anything identifying you. Lichess's and chess.com's own privacy policies cover what they do with those requests.</p>
       <p>Photographs in History of Chess are bundled with the app, so viewing them makes no network request.</p>
@@ -86,7 +89,7 @@
       <h2>Children</h2>
       <p>This app is not directed at children under 13 and we do not knowingly collect personal information from them.</p>
       <h2>Puzzle and artwork sources</h2>
-      <p>Puzzles come from the Lichess open puzzle database (CC0, public domain) and are bundled with the app - solving puzzles needs no network access at all. Piece artwork is bundled from several open-source Lichess piece sets, and the Computer opponent is Stockfish, used under the GPLv3. Pro's analysis also runs Stockfish on your phone, so the positions it analyses never leave the device. Full credits are in <strong>More &rsaquo; Info &amp; Credits</strong>.</p>
+      <p>Puzzles come from the Lichess open puzzle database (CC0, public domain) and are bundled with the app - solving puzzles needs no network access at all. Piece artwork is bundled from open-source sets (Classic from Wikimedia Commons, the others from the Lichess piece library), and the Computer opponent is Stockfish, used under the GPLv3. Pro's analysis also runs Stockfish on your phone, so the positions it analyses never leave the device. Full credits are in <strong>More &rsaquo; Info &amp; credits</strong>.</p>
       <h2>Changes to this policy</h2>
       <p>If the app changes how data is handled, this policy and the app's Play Store Data Safety listing will be updated to match before the change ships.</p>
       <aside class="legal-callout"><strong>Questions?</strong> Reach us at <a href="mailto:cabinroomstudio42@gmail.com">cabinroomstudio42@gmail.com</a>.</aside>
