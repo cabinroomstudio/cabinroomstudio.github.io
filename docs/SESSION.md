@@ -1,20 +1,13 @@
 # Session notes
 
-Last updated: 2026-12-08 (Taqtiq page, branch taqtiq-page)
+Last updated: 2026-12-23 (Taqtiq live, branch taqtiq-live)
 
 ## Now
 
-2026-12-08: `taqtiq.html` and a Taqtiq card on `index.html`, on branch
-`taqtiq-page`, not pushed; push only on the owner's word. Taqtiq is in Play
-closed testing (since 7 Dec), so both Play buttons say "Early access on Google
-Play" and the card's pill is `app-tag--soon`. Images from
-`C:\Projects\Android\releases\taqtiq-store` (feature graphic A, slides v3) as
-`assets/img/taqtiq-*`; `og-taqtiq.jpg` drawn with the ChessPuzzle repo's
-`scripts/store` helpers. At production: buttons back to "Get it on", pill to
-"Live on Google Play", and update the hero note, the CTA and the apps intro.
-Open: the live `chesspuzzle-privacy.html` is older than the policy on the
-ChessPuzzle `main` branch (name and photo paragraph, piece art credit, date);
-reported to the owner, not changed.
+2026-12-23: Taqtiq is public on Google Play. On branch `taqtiq-live` the early
+access wording is gone from `index.html` and `taqtiq.html` (buttons "Get it on",
+pill "Live on Google Play", hero note, CTA, apps intro). The Play link itself was
+already right. Not pushed; push only on the owner's word.
 
 Earlier, 2026-11-23: `chesspuzzle-privacy.html` and
 `chesspuzzle-terms.html` added for the chess app (working name Taqtiq,
@@ -63,7 +56,7 @@ on disk, and "WFO Tracker" survives only in the two redirect stubs.
 - No "No ads" claim in the hero: OfficeTrack serves ads.
 - 2026-10-31: the site advertises shipped apps only. Both Weighly and OfficeTrack
   are in Play production and each has a card, a product page and a Play button.
-  2026-12-08: Taqtiq is shown while in closed testing, labelled early access.
+  2026-12-23: Taqtiq joined them, live on Google Play.
 - 2026-10-31: internal files stay in the repo but out of the published site, via
   `exclude: [docs, scripts]` in `_config.yml`. Add new internal folders there.
 - Shared chrome (nav, drawer, footer) lives in `components.css`, not
